@@ -1,0 +1,19 @@
+import styles from "./FriendList.module.css"
+
+const FriendListItem = (avatar, name, isOnline) => {
+    return (
+    <div className={styles.friends}>
+            <img className={styles.avatar} src={avatar} alt="avatar" width="48" />
+            <p className={styles.name}>{name}</p>
+            <p className={isOnline ? styles.online : styles.offline}>{isOnline ? 'Online' : 'Offline'}</p>
+    </div>
+);
+};
+
+const FriendList = ({ avatar, name, isOnline }) = {
+    return(
+        
+    )
+}
+
+export default FriendList;
